@@ -87,7 +87,7 @@
     "icon": "https://liteapks.com/wp-content/uploads/2022/08/stumble-guys-150x150.jpg",
     "banner": "https://liteapks.com/wp-content/uploads/2022/08/stumble-guys-1.jpg",
     "categories": [
-      "Game","Action"
+      "game. action"
     ],
     "version": "0.106",
     "size": "473 MB",
@@ -147,8 +147,49 @@
     ],
     "screenshots": [
       "https://appteka.store/screenshot/1577d58fd42f6cda704290125e8e89ded53a83ed.jpg?e=1799280000&s=jII3ahjiAo1ELWeKLDhWHw",
+      "https://appteka.store/screenshot/6499a1b9b8fad2abbe0afdabc402b20cdc18ce0f.jpg?e=1799280000&s=9BXUG8C1JI6yftlbPup6Ew",
       "https://appteka.store/screenshot/adc883716a6cae77009fa9b2d7cb99af6db59ddb.jpg?e=1799280000&s=FXZibUFo2mq3ZV-r-TjlFQ",
       "https://appteka.store/screenshot/7cecdf5a84afdbeedb829e5f1bede3f6217e90f2.jpg?e=1799280000&s=jIROdf5vmYAxvOVV9TSLdg"
+    ]
+  },
+  "perplexity": {
+    "name": "Perplexity",
+    "icon": "https://liteapks.com/wp-content/uploads/2025/05/perplexity-ask-anything-150x150.webp",
+    "banner": "https://liteapks.com/wp-content/uploads/2025/05/perplexity-ask-anything-1.webp",
+    "categories": [
+      "App",
+      "Ai"
+    ],
+    "version": "2.109.2",
+    "size": "50",
+    "updated": "26 Des 2026",
+    "developer": "PerplexityAI",
+    "rating": 4.8,
+    "downloads": "100 jt+",
+    "description": "Perplexity AI adalah mesin pencari sekaligus asisten riset berbasis kecerdasan buatan yang menjawab pertanyaan pengguna secara langsung dalam bentuk ringkasan percakapan yang mudah dipahami, lengkap dengan sumber referensi kutipan (real-time web citations) sehingga kamu bisa mengecek keakuratan informasi tanpa perlu membuka banyak tab tautan secara manual.",
+    "features": [
+      "Premium"
+    ],
+    "links": [
+      {
+        "label": "LiteAPKs",
+        "url": "https://liteapks.com/perplexity.html"
+      },
+      {
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=ai.perplexity.app.android"
+      },
+      {
+        "label": "Appteka",
+        "url": "https://appteka.store/app/9d1r352615"
+      }
+    ],
+    "screenshots": [
+      "https://liteapks.com/wp-content/uploads/2025/05/perplexity-ask-anything-2.webp",
+      "https://liteapks.com/wp-content/uploads/2025/05/perplexity-ask-anything-3.webp",
+      "https://liteapks.com/wp-content/uploads/2025/05/perplexity-ask-anything-4.webp",
+      "https://liteapks.com/wp-content/uploads/2025/05/perplexity-ask-anything-5.webp",
+      "https://liteapks.com/wp-content/uploads/2025/05/perplexity-ask-anything-6.webp"
     ]
   }
 }
