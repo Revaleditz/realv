@@ -191,5 +191,41 @@
       "https://liteapks.com/wp-content/uploads/2025/05/perplexity-ask-anything-5.webp",
       "https://liteapks.com/wp-content/uploads/2025/05/perplexity-ask-anything-6.webp"
     ]
+  },
+  "duolingo": {
+    "name": "Duolingo",
+    "icon": "https://liteapks.com/wp-content/uploads/2022/04/duolingo-language-lessons-150x150.png",
+    "banner": "https://liteapks.com/wp-content/uploads/2022/04/duolingo-language-lessons-1.png",
+    "categories": [
+      "App",
+      "Education"
+    ],
+    "version": "6.110.2",
+    "size": "49 MB",
+    "updated": "16 Dec 2026",
+    "rating": 4,
+    "description": "1 M+Duolingo adalah aplikasi pembelajaran bahasa dan keterampilan berbasis gamification yang memecah materi menjadi pelajaran singkat interaktif—mulai dari kosakata, tata bahasa, mendengarkan, hingga berbicara—dengan sistem streak harian, nyawa/poin, dan leaderboard agar proses belajar terasa ringan serta konsisten dilakukan setiap hari.",
+    "features": [
+      "Premium Unlock",
+      "Optimized Size"
+    ],
+    "links": [
+      {
+        "label": "LiteAPKs",
+        "url": "https://liteapks.com/duolingo.html"
+      },
+      {
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.duolingo"
+      }
+    ],
+    "screenshots": [
+      "https://liteapks.com/wp-content/uploads/2022/04/duolingo-language-lessons-2.png",
+      "https://liteapks.com/wp-content/uploads/2022/04/duolingo-language-lessons-3.png",
+      "https://liteapks.com/wp-content/uploads/2022/04/duolingo-language-lessons-4.png",
+      "https://liteapks.com/wp-content/uploads/2022/04/duolingo-language-lessons-5.png",
+      "https://liteapks.com/wp-content/uploads/2022/04/duolingo-language-lessons-6.png",
+      "https://liteapks.com/wp-content/uploads/2022/04/duolingo-language-lessons-7.png"
+    ]
   }
 }
