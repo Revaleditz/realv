@@ -87,7 +87,7 @@
     "icon": "https://liteapks.com/wp-content/uploads/2022/08/stumble-guys-150x150.jpg",
     "banner": "https://liteapks.com/wp-content/uploads/2022/08/stumble-guys-1.jpg",
     "categories": [
-      "Game. Action"
+      "game. action"
     ],
     "version": "0.106",
     "size": "473 MB",
@@ -216,7 +216,8 @@
       },
       {
         "label": "Google Play",
-        "url": "https://play.google.com/store/apps/details?id=com.duolingo"
+        "url": "https://play.google.com/store/apps/details?id=com.duolingo",
+        "primary": true
       }
     ],
     "screenshots": [
@@ -226,6 +227,72 @@
       "https://liteapks.com/wp-content/uploads/2022/04/duolingo-language-lessons-5.png",
       "https://liteapks.com/wp-content/uploads/2022/04/duolingo-language-lessons-6.png",
       "https://liteapks.com/wp-content/uploads/2022/04/duolingo-language-lessons-7.png"
+    ]
+  },
+  "frag-pro-shooter": {
+    "name": "FRAG pro shooter",
+    "icon": "https://liteapks.com/wp-content/uploads/2022/06/frag-pro-shooter-150x150.png",
+    "banner": "https://liteapks.com/wp-content/uploads/2022/06/frag-pro-shooter-mod-apk.jpeg",
+    "categories": [
+      "Game",
+      "Action"
+    ],
+    "version": "5.8.1",
+    "size": "149 MB",
+    "updated": "15 Sep 2026",
+    "developer": "Oh BiBi",
+    "rating": 4,
+    "downloads": "100 jt+",
+    "description": "FRAG Pro Shooter adalah game tembak-menembak berbasis pahlawan (hero shooter) PvP yang memadukan sudut pandang orang pertama (FPS) dan orang ketiga (TPS) dalam duel cepat 1v1 maupun 2v2, di mana pemain menyusun tim berisi 5 karakter dengan senjata serta kemampuan unik untuk menghancurkan markas lawan sekaligus bebas berpindah kendali antar-karakter secara instan di tengah pertandingan.",
+    "features": [
+      "Mega menu",
+      "Money",
+      "Good Mode"
+    ],
+    "links": [
+      {
+        "label": "LiteApks",
+        "url": "https://liteapks.com/frag-pro-shooter.html"
+      },
+      {
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.ohbibi.fps",
+        "primary": true
+      }
+    ]
+  },
+  "eyes-game-horor": {
+    "name": "Eyes: Game horor",
+    "icon": "https://liteapks.com/wp-content/uploads/2022/06/eyes-150x150.png",
+    "banner": "https://liteapks.com/wp-content/uploads/2022/07/eyes-scary-thriller-mod.png",
+    "categories": [
+      "Game",
+      "Adventure"
+    ],
+    "version": "8.5.2",
+    "size": "61 MB",
+    "updated": "20 Dec 2026",
+    "developer": "Fearless Games Team",
+    "rating": 4.4,
+    "downloads": "100 jt",
+    "description": "Eyes: The Horror Game adalah gim bertahan hidup horor sudut pandang orang pertama yang menegangkan. Pemain menjelajahi bangunan tua dan gelap—seperti rumah besar atau rumah sakit terbengkalai—sambil mengumpulkan kantong uang atau barang tertentu untuk bisa keluar dengan selamat. Suasana mencekam dibangun melalui pencahayaan minim, suara langkah kaki, serta bayangan yang memicu kewaspadaan terus-menerus sepanjang permainan.",
+    "features": [
+      "Unlocked",
+      "Immortal"
+    ],
+    "links": [
+      {
+        "label": "LiteApks",
+        "url": "https://liteapks.com/eyes-scary-thriller.html"
+      },
+      {
+        "label": "Google play",
+        "url": "https://play.google.com/store/apps/details?id=com.eyesthegame.eyes",
+        "primary": true
+      }
+    ],
+    "screenshots": [
+      "https://liteapks.com/wp-content/uploads/2022/06/eyes-1.png"
     ]
   }
 }
