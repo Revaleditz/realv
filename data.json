@@ -337,5 +337,73 @@
       "https://liteapks.com/wp-content/uploads/2024/02/shadow-fight-2-2.webp",
       "https://liteapks.com/wp-content/uploads/2024/02/shadow-fight-2-1.webp"
     ]
+  },
+  "youtube-music": {
+    "name": "YouTube Music",
+    "icon": "https://liteapks.com/wp-content/uploads/2022/04/youtube-music-150x150.png",
+    "banner": "https://liteapks.com/wp-content/uploads/2022/04/youtube-music-1.png",
+    "categories": [
+      "App",
+      "Musik"
+    ],
+    "version": "9.51.51",
+    "size": "55 MB",
+    "updated": "23 Des 2026",
+    "developer": "Google LLC",
+    "rating": 4.5,
+    "downloads": "5 M+",
+    "description": "YouTube Music adalah layanan streaming musik resmi dari Google yang memungkinkan pengguna mendengarkan jutaan lagu, album, remix, hingga video musik serta live performance langsung dari katalog YouTube, lengkap dengan fitur rekomendasi otomatis berbasis AI, lirik lagu, pemutaran latar belakang dan unduhan offline (untuk pelanggan Premium), serta integrasi akun Google lintas perangkat.",
+    "features": [
+      "Premium Unlock"
+    ],
+    "links": [
+      {
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.music",
+        "primary": true
+      }
+    ],
+    "screenshots": [
+      "https://liteapks.com/wp-content/uploads/2022/04/youtube-music-2.png",
+      "https://liteapks.com/wp-content/uploads/2022/04/youtube-music-3.png",
+      "https://liteapks.com/wp-content/uploads/2022/04/youtube-music-4.png",
+      "https://liteapks.com/wp-content/uploads/2022/04/youtube-music-5.png",
+      "https://liteapks.com/wp-content/uploads/2022/04/youtube-music-6.png",
+      "https://liteapks.com/wp-content/uploads/2022/04/youtube-music-7.png"
+    ]
+  },
+  "beautyplus": {
+    "name": "BeautyPlus",
+    "icon": "https://liteapks.com/wp-content/uploads/2022/05/beautyplus-snap-retouch-filter-150x150.png",
+    "banner": "https://liteapks.com/wp-content/uploads/2022/05/beautyplus-snap-retouch-filter-1.png",
+    "categories": [
+      "App",
+      "Photography"
+    ],
+    "version": "7.52.0",
+    "size": "238 MB",
+    "updated": "19 Dec 2026",
+    "developer": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+    "rating": 4.7,
+    "downloads": "500 jt+",
+    "description": "BeautyPlus adalah aplikasi kamera swafoto serta editor foto dan video berbasis AI yang membantu pengguna merapikan tampilan wajah secara natural, mencoba riasan virtual atau gaya rambut, menghapus objek maupun latar belakang yang mengganggu, meningkatkan ketajaman gambar lama atau buram, serta membuat kolase dan efek filter retro untuk kebutuhan media sosial.",
+    "features": [
+      "Premium Unlock"
+    ],
+    "links": [
+      {
+        "label": "LiteApks",
+        "url": "https://liteapks.com/beautyplus.html"
+      },
+      {
+        "label": "Google play",
+        "url": "https://play.google.com/store/apps/details?id=com.commsource.beautyplus",
+        "primary": true
+      }
+    ],
+    "screenshots": [
+      "https://liteapks.com/wp-content/uploads/2022/05/beautyplus-snap-retouch-filter-2.png",
+      "https://liteapks.com/wp-content/uploads/2022/05/beautyplus-snap-retouch-filter-3.png"
+    ]
   }
 }
